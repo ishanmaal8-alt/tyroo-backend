@@ -5,7 +5,14 @@ require('dotenv').config();
 
 const app = express();
 app.use(express.json());
-app.use(cors());
+
+// Better CORS setup
+app.use(cors({
+  origin: ['https://tyroo.pages.dev', 'http://localhost:3000'],
+  credentials: true,
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
 
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'AvVyYyYy@8274#ironveil98@@@@.gshot';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'AvVyAG926490cintro';
