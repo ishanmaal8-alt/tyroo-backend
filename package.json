@@ -9,6 +9,7 @@
     "express": "latest",
     "jsonwebtoken": "latest",
     "cors": "latest",
-    "dotenv": "latest"
+    "dotenv": "latest",
+    "cookie-parser": "latest"
   }
 }
