@@ -10,6 +10,6 @@
     "jsonwebtoken": "latest",
     "cors": "latest",
     "dotenv": "latest",
-    "cookie-parser": "latest"
+    "@supabase/supabase-js": "latest"
   }
 }
